@@ -4,6 +4,8 @@
 
 A shopping list for builders: say what you need and watch it count up while you collect.
 
+![Screenshot](docs/screenshot.png)
+
 ## What it does
 
 - Type `64 oak planks`, `3s stone` (three stacks) or `2k glass` and click the item.
