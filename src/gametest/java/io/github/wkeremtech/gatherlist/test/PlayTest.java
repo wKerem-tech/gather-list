@@ -17,11 +17,11 @@ public final class PlayTest implements FabricClientGameTest {
             mc.options.simulationDistance().set(5);
         });
         try (TestSingleplayerContext world = context.worldBuilder().create()) {
-            world.getClientWorld().waitForChunksRender();
             context.runOnClient(mc -> {
                 mc.options.menuBackgroundBlurriness().set(5);
                 mc.options.framerateLimit().set(60);
             });
+            world.getClientWorld().waitForChunksRender();
             var server = world.getServer();
             server.runCommand("give @p oak_planks 40");
             server.runCommand("give @p blue_shulker_box[container=[{slot:0,item:{id:\"minecraft:oak_planks\",count:30}}]]");
