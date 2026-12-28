@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "gather-list-test",
+  "version": "1.0.0",
+  "name": "Gather List play test",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-client-gametest": [
+      "io.github.wkeremtech.gatherlist.test.PlayTest"
+    ]
+  },
+  "depends": {
+    "gather-list": "*"
+  }
+}

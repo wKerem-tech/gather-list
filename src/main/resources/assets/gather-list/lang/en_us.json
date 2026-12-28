@@ -1,0 +1,15 @@
+{
+  "key.category.gather-list.main": "Gather List",
+  "key.gather-list.open": "Open the list",
+  "key.gather-list.toggle": "Show or hide on screen",
+  "gather-list.title": "Gather List",
+  "gather-list.search": "64 oak planks, 3s stone, 2k glass...",
+  "gather-list.empty": "Type an amount and an item to add it.",
+  "gather-list.need": "%s of %s",
+  "gather-list.stacks": "%s stacks",
+  "gather-list.add": "Click to add %s",
+  "gather-list.held": "Add held item",
+  "gather-list.clean": "Remove finished",
+  "gather-list.done": "%s: done!",
+  "gather-list.more": "and %s more"
+}

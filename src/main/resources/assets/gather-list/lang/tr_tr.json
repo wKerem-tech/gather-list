@@ -1,0 +1,15 @@
+{
+  "key.category.gather-list.main": "Toplama Listesi",
+  "key.gather-list.open": "Listeyi aç",
+  "key.gather-list.toggle": "Ekranda göster veya gizle",
+  "gather-list.title": "Toplama Listesi",
+  "gather-list.search": "64 oak planks, 3s stone, 2k glass...",
+  "gather-list.empty": "Eklemek için miktar ve eşya yaz.",
+  "gather-list.need": "%s / %s",
+  "gather-list.stacks": "%s deste",
+  "gather-list.add": "%s tane eklemek için tıkla",
+  "gather-list.held": "Eldekini ekle",
+  "gather-list.clean": "Bitenleri sil",
+  "gather-list.done": "%s: tamam!",
+  "gather-list.more": "ve %s tane daha"
+}

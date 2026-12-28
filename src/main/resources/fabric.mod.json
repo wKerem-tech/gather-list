@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "gather-list",
+  "version": "${version}",
+  "name": "Gather List",
+  "description": "A shopping list for builders: say what you need and watch it count up while you collect.",
+  "authors": [
+    "wKerem-tech"
+  ],
+  "contact": {
+    "homepage": "https://github.com/wKerem-tech/gather-list",
+    "sources": "https://github.com/wKerem-tech/gather-list",
+    "issues": "https://github.com/wKerem-tech/gather-list/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/gather-list/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "io.github.wkeremtech.gatherlist.GatherList"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
